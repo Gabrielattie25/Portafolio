@@ -1,24 +1,23 @@
 ---
-layout: default
 title: Inicio
+layout: home
 nav_order: 1
 ---
 
-# Plantilla de documentación con Just the Docs
+# Gabriel Attie Bucay
 
-Este repositorio está diseñado para entender como utilizar la plantilla de repositorio que utiliza **"Just the docs"** de Jekyll y el lenguaje **"Markdown"**:
+![Foto de Gabriel Attie]({{ "/assets/img/foto-gabo.jpg" | relative_url }}){: width="250" }
 
-1. **Crear y publicar** el sitio en GitHub Pages.
-2. Aprender la **estructura** típica de un repo de documentación.
-3. Dominar **Markdown** (texto, listas, tablas, código).
-4. Configurar la **navegación** (sidebar, secciones, orden).
-5. Agregar **imágenes, videos** y otros recursos.
-6. Ajustar **estilos** (logo, colores, footer).
+## Sobre mí
 
+Soy estudiante de primer semestre de **Ingeniería en Inteligencia Artificial** en la **Universidad Iberoamericana**.
 
-Contenido:
-- [1. Publicar en GitHub Pages](01-publicar-en-github-pages.md)
-- [2. Estructura del repositorio](02-estructura-del-repo.md)
-- [3. Escribir en Markdown](03-markdown.md)
-- [4. Personalización visual](04-estilos.md)
+Me interesa aplicar la inteligencia artificial en la industria, especialmente en **fábricas**: sistemas de inventario, automatización y programas que hagan los procesos más rápidos, útiles y eficientes.
 
+En este portafolio voy a ir subiendo mis proyectos, acreditaciones y trabajos a lo largo de la carrera.
+
+Fuera de la escuela me gustan los perfumes, la música house, el ping pong y los coches deportivos.
+
+## Contacto
+
+📧 Correo: [gabattie10@gmail.com](mailto:gabattie10@gmail.com)
