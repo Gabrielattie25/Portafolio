@@ -6,7 +6,7 @@ nav_order: 1
 
 # Gabriel Attie Bucay
 
-![Foto de Gabriel Attie]({{ "/assets/img/foto-gabo.jpg" | relative_url }}){: width="250" }
+![Foto de Gabriel Attie]({{ "/assets/img/foto-gabrielattie.jpg" | relative_url }}){: width="250" }
 
 ## Sobre mí
 
